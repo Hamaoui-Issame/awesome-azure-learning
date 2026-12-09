@@ -21,6 +21,7 @@ You will find resources like general recommendations, detailed coding templates 
 ## Templates
 | Title/Link | Description | Author |
 | :--------: | :---------- | :----- |
+| [FinOps Radar Lite](https://github.com/HiGrp/finopsradar-lite) | Open-source SQL queries on Databricks system tables to find Azure Databricks cost waste: top jobs, untagged spend, spikes, SQL warehouses. | Hi Group |
 
 
 ## Articles & Guides 
